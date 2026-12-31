@@ -25,7 +25,7 @@ Tkinter is included with many standard Python installations. On some Linux distr
 Clone the repository and enter the project directory:
 
 ```bash
-git clone https://github.com/Menagasivakumar/Restaurantbillingsystem.git
+git clone https://github.com/mohanv96/Restaurantbillingsystem.git
 cd Restaurantbillingsystem
 ```
 
